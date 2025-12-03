@@ -1,7 +1,7 @@
 
 # Name: Ayush
-# Date: 2024
-# Project: Daily Calorie Tracker - Mini Project
+# Date: 2025
+# Project: Daily Calorie Tracker 
 
 import datetime
 
@@ -88,3 +88,4 @@ else:
     print("\nReport NOT saved.")
 
 print("\nThank you for using the Daily Calorie Tracker!")
+
